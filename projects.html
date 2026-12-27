@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Arunkumar Pitchiah: Power Apps, Power Automate, SharePoint modernization, Power BI reporting and enterprise automation solutions.">
     <title>Projects | Arunkumar P</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -120,6 +121,9 @@
     <nav class="navbar navbar-expand-lg fixed-top nav-glass">
         <div class="container">
             <a class="navbar-brand fw-bold text-white" href="index.html">Arunkumar Pitchiah<span class="text-gradient">.</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars text-white"></i>
+            </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                 <ul class="navbar-nav gap-3">
                     <li><a class="nav-link" href="index.html">Overview</a></li>
@@ -135,7 +139,7 @@
         <a href="index.html" class="btn-back mb-3 mt-3"><i class="fas fa-arrow-left"></i> Back</a>
 
         <h2 class="display-5 fw-bold mb-1 animate-fade-in">Technical <span class="text-gradient">Projects.</span></h2>
-        <p class="page-subtitle animate-fade-in delay-1">Enterprise applications, UI optimizations, automation flows, and Power BI reporting.</p>
+        <p class="page-subtitle animate-fade-in delay-1">Enterprise applications, SharePoint modernization, automation flows, Power BI reporting, and UI optimizations.</p>
 
         <div class="row g-3">
 
@@ -158,6 +162,40 @@
                         <li>Built project allocation logic with % Time validation and auto-balance adjustment.</li>
                         <li>Developed indexed delegation tracking and collection-based performance optimization.</li>
                         <li>Integrated scheduled reminder flows.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ── SharePoint Modernization ── -->
+            <div class="col-lg-6 animate-slide-up delay-2">
+                <div class="project-card accent-purple">
+                    <p class="project-number"></p>
+                    <div class="tag-row">
+                        <span class="tech-tag tag-purple">SharePoint</span>
+                        <span class="tech-tag tag-orange">PowerShell</span>
+                    </div>
+                    <h5 class="project-title">SharePoint Site Modernization (450+ Pages)</h5>
+                    <p class="project-desc">Led a modernization initiative across 450+ SharePoint site pages to bring consistency and reduce manual effort.</p>
+                    <ul>
+                        <li>Standardized page layouts and replaced/injected web parts across the pages.</li>
+                        <li>Built a PowerShell automation script to apply bulk changes, cutting manual page-by-page effort and delivery turnaround time.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ── Weekly Timesheet App & Automation ── -->
+            <div class="col-lg-6 animate-slide-up delay-2">
+                <div class="project-card accent-blue">
+                    <p class="project-number"></p>
+                    <div class="tag-row">
+                        <span class="tech-tag tag-purple">SPFx</span>
+                        <span class="tech-tag tag-blue">Power Automate</span>
+                        <span class="tech-tag tag-green">Excel</span>
+                    </div>
+                    <h5 class="project-title">Weekly Timesheet Application & Automation</h5>
+                    <ul>
+                        <li><strong>Timesheet Application:</strong> Developed an internal weekly timesheet application (SPFx, Power Automate) with weekly submission, tracking and reminders, built from a given design and requirements document using AI-assisted development.</li>
+                        <li><strong>Timesheet Automation:</strong> Built a scheduled Power Automate flow that takes an Excel template, calculates overall hours, applies user-based formulas dynamically, and fills the file for assigned users.</li>
                     </ul>
                 </div>
             </div>
@@ -214,6 +252,44 @@
                 </div>
             </div>
 
+            <!-- ── Approvals & Notification Flows ── -->
+            <div class="col-lg-6 animate-slide-up delay-3">
+                <div class="project-card accent-blue">
+                    <p class="project-number"></p>
+                    <div class="tag-row">
+                        <span class="tech-tag tag-blue">Power Automate</span>
+                        <span class="tech-tag tag-purple">Approvals</span>
+                    </div>
+                    <h5 class="project-title">Approval & Notification Flows</h5>
+                    <ul>
+                        <li><strong>Expense & Asset Management:</strong> Built Power Automate flows covering end-to-end approval routing and tracking business logic.</li>
+                        <li><strong>Email & Approval Notifications:</strong> Developed email notification flows for finance requisition workflow events and approval email notifications.</li>
+                        <li><strong>Task & Overdue Notifications:</strong> Worked on task and overdue notification flows as part of flow and process modernization.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ── Power BI Reporting ── -->
+            <div class="col-lg-12 animate-slide-up delay-3">
+                <div class="project-card accent-purple">
+                    <p class="project-number"></p>
+                    <div class="tag-row">
+                        <span class="tech-tag tag-purple">Power BI</span>
+                        <span class="tech-tag tag-blue">DAX</span>
+                        <span class="tech-tag tag-green">Azure SQL</span>
+                        <span class="tech-tag tag-orange">OData</span>
+                        <span class="tech-tag tag-blue">Fabric REST API</span>
+                    </div>
+                    <h5 class="project-title">Power BI Reporting & Financial Analytics</h5>
+                    <hr class="feature-divider">
+                    <ul>
+                        <li><strong>Financial Reporting Suite:</strong> Built four reports — Yearly P&amp;L, Monthly/Rolling 3M P&amp;L, Cash Flow, and Balance Sheet — replacing manual Excel reporting during an ERP migration from Dynamics AX to Business Central. Modeled Azure SQL and OData sources with a shared date table and wrote 40+ line-item DAX measures that merge both systems into one continuous set of books, reconciled against the client's AX statements. Addressed client enhancements and deployed the reports to the client workspace.</li>
+                        <li><strong>Tenant Health Application:</strong> Built a 6-page Power BI application using the Fabric REST API — configured app registration to retrieve admin data, created tables using queries and built relationships, and designed Overview, Workspace Details and Top 10 priority-fix pages. Individually handled documentation, design, development, testing and the marketplace deployment process.</li>
+                        <li><strong>PRC Service Request Management:</strong> Designed a 3-page report tracking request volume, approval performance, turnaround time, SLA, and service status, with DAX KPI/SLA measures and scheduled refresh from SharePoint.</li>
+                    </ul>
+                </div>
+            </div>
+
             <!-- ── Web UI Optimization ── -->
             <div class="col-lg-6 animate-slide-up delay-3">
                 <div class="project-card accent-orange">
@@ -232,21 +308,20 @@
                 </div>
             </div>
 
-            <!-- ── Power BI Reporting ── -->
-            <div class="col-lg-12 animate-slide-up delay-3">
-                <div class="project-card accent-purple">
+            <!-- ── Solution Design Training ── -->
+            <div class="col-lg-6 animate-slide-up delay-3">
+                <div class="project-card accent-green">
                     <p class="project-number"></p>
                     <div class="tag-row">
-                        <span class="tech-tag tag-purple">Power BI</span>
-                        <span class="tech-tag tag-blue">DAX</span>
-                        <span class="tech-tag tag-green">Azure SQL</span>
-                        <span class="tech-tag tag-orange">OData</span>
+                        <span class="tech-tag tag-green">Solution Design</span>
+                        <span class="tech-tag tag-purple">AI-Based Training</span>
                     </div>
-                    <h5 class="project-title">Power BI Reporting & Financial Analytics</h5>
-                    <hr class="feature-divider">
+                    <h5 class="project-title">IT Laptop & Asset Tracking App: Solution Proposal</h5>
+                    <p class="project-desc">Completed as part of an AI-based communication training.</p>
                     <ul>
-                        <li><strong>Financial Reporting Suite:</strong> Built four reports — Yearly P&amp;L, Monthly/Rolling 3M P&amp;L, Cash Flow, and Balance Sheet — replacing manual Excel reporting during an ERP migration from Dynamics AX to Business Central. Modeled Azure SQL and OData sources with a shared date table and wrote 40+ line-item DAX measures that merge both systems into one continuous set of books, reconciled against the client's AX statements.</li>
-                        <li><strong>PRC Service Request Management:</strong> Designed a 3-page report tracking request volume, approval performance, turnaround time, SLA, and service status, with DAX KPI/SLA measures and scheduled refresh from SharePoint.</li>
+                        <li>Prepared and proposed a 2-page solution document for an IT laptop and asset tracking app.</li>
+                        <li>Held an interactive session with a Copilot assistant acting as the customer.</li>
+                        <li>Explained the solution and answered its business and technical questions.</li>
                     </ul>
                 </div>
             </div>
@@ -258,14 +333,17 @@
                     <div class="tag-row">
                         <span class="tech-tag tag-green">AI R&D</span>
                         <span class="tech-tag tag-orange">PowerShell</span>
+                        <span class="tech-tag tag-purple">Power BI R&D</span>
                     </div>
                     <h5 class="project-title">Internal Projects & Emerging Tech</h5>
                     <hr class="feature-divider">
                     <ul>
                         <li>Developed and upgraded internal Helpdesk and Leave Management System (LMS) with improved UI/UX, and supported the Marketing Hub internal project.</li>
+                        <li>Supported an internal performance application (goal setting and scorecards), completing the SQL backend work and analysing its Azure-based setup.</li>
                         <li>Delivered training sessions covering SharePoint, Power Automate, web parts, and Microsoft Forms.</li>
                         <li>Developed <strong>PowerShell scripts</strong> to automate sprint creation in Azure DevOps Boards and recover deleted flows from Power Automate.</li>
                         <li>Conducted R&D on <strong>AI-assisted Power Pages</strong> development using PAC CLI, VS Code, and GitHub Copilot to enhance development efficiency.</li>
+                        <li>Researched how <strong>MCP</strong> can help build Power BI semantic models (compared against an existing Power BI application) and analysed Microsoft Marketplace applications for a Power BI template app.</li>
                     </ul>
                 </div>
             </div>
